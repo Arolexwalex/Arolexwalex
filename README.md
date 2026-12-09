@@ -11,14 +11,13 @@
 
 | Project | Key Tech Stack | Focus Area | Links |
 | :--- | :--- | :--- | :--- |
-| **QuantPulse MCP** | Python, MCP (`stdio`), `pytest`, TTL Caching | Deterministic Financial Market-Data & Risk Tooling Server (5/5 protocol & unit tests) | [GitHub Repo](https://github.com/Arolexwalex/quantpulse-mcp) |
-| **Sandboxed Quant Analyst** | Python, `pandas`, `yfinance`, Isolated Subprocess / E2B | Self-Healing Quantitative Equity Analysis & Risk Visualization Pipeline | [GitHub Repo](https://github.com/Arolexwalex/sandbox-quant-analyst) |
-| **Financial Filings RAG** | Python, TF-IDF, `pypdf`, `pytest` | Citation-Backed Financial Q&A with Refusal Thresholds (100% benchmark accuracy) | [GitHub Repo](https://github.com/Arolexwalex/financial-rag-pipeline) |
+| **Deterministic Portfolio & Market-Data MCP** | Python, MCP (`stdio`), `pytest`, TTL Caching | Client Case Study: Eliminates LLM math errors & API throttling in advisory AI workflows (5/5 CI tests) | [GitHub Repo](https://github.com/Arolexwalex/quantpulse-mcp) |
+| **Zero-Trust Multi-Asset Risk Engine** | Python, `pandas`, `yfinance`, Isolated Subprocess / E2B | Client Case Study: Self-healing sandboxed risk & drawdown reporting with zero host exposure | [GitHub Repo](https://github.com/Arolexwalex/sandbox-quant-analyst) |
+| **Audit-Grade Financial & Treasury RAG** | Python, TF-IDF, `pypdf`, `pytest` | Client Case Study: Citation-backed Q&A with refusal gates & 100% benchmark accuracy | [GitHub Repo](https://github.com/Arolexwalex/financial-rag-pipeline) |
 | **GrainGuard** | Qwen3-4B, GGUF, LoRA, Local RAG, Gradio | Offline Edge AI (~3s latency on 8GB RAM, 0 GPU) | [GitHub Repo](https://github.com/Arolexwalex/grainguard) |
 | **MarketPulse AI** | LangChain, FastAPI, Tool Calling, Render | Agentic Market Research (Multi-step web orchestration) | [GitHub Repo](https://github.com/Arolexwalex/marketpulse-backend) |
 | **FinDoc AI** | LangChain, ChromaDB, React, Python | Document Intelligence RAG (Semantic PDF querying) | [GitHub Repo](https://github.com/Arolexwalex/findoc-backend) |
 | **MediChat** | Flutter, FastAPI, OpenAI API, Streaming | Cross-Platform AI App (Real-time SSE token streaming) | [GitHub Repo](https://github.com/Arolexwalex/Medichat) |
-
 ---
 
 ### 🛠️ Technical Stack & Tooling
